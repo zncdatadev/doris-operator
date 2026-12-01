@@ -371,6 +371,3 @@ func adaptConfigSpec(config *ConfigSpec) *commonsv1alpha1.RoleGroupConfigSpec {
 
 	return adapted
 }
-func init() {
-	SchemeBuilder.Register(&DorisCluster{}, &DorisClusterList{})
-}
