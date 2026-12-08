@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/evanphx/json-patch v5.9.11+incompatible
 	github.com/go-sql-driver/mysql v1.10.0
-	github.com/onsi/ginkgo/v2 v2.31.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.41.0
 	github.com/zncdatadev/operator-go v0.13.0
 	k8s.io/apimachinery v0.37.3
